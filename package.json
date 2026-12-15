@@ -1,0 +1,25 @@
+{
+  "name": "coride-ridetogether-mumbai",
+  "version": "1.0.0",
+  "description": "CoRide (RideTogether) - Node.js, Express.js, React.js & SQL Ride-Sharing, Women Safety & Car Rental Platform for Mumbai (Borivali, Kandivali & Beyond)",
+  "main": "backend/server.js",
+  "scripts": {
+    "build": "vite build",
+    "start": "node backend/server.js",
+    "test": "node --test tests/matching.test.js",
+    "dev:server": "node backend/server.js",
+    "dev:client": "vite"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7"
+  }
+}
